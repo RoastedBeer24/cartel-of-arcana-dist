@@ -4,7 +4,7 @@
 @char lyra 리라
 @char oren 오렌
 @bg office
-: 비 내리는 밤. 마법 도시의 낡은 탐정 사무소.
+: 비 내리는 밤. 마법 도시 아르카나의 낡은 탐정 사무소.
 @show lyra normal left
 리라: 드디어 첫 의뢰네. 떨려?
 @show oren normal right
