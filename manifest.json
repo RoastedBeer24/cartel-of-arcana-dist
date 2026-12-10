@@ -1,0 +1,32 @@
+{
+ "version": "0.1.2",
+ "built": "2026-12-10T01:03:34.449Z",
+ "boot": {
+  "windows": {
+   "ver": 1,
+   "url": "https://github.com/RoastedBeer24/cartel-of-arcana-dist/releases/download/boot1/CartelOfArcana.exe",
+   "sha": "7fa1a12e409faa454207c375ddb4a6abd7f1643a6784ca41d3bedce06ed49eab",
+   "size": 109280656
+  },
+  "android": {
+   "ver": 1,
+   "url": "https://github.com/RoastedBeer24/cartel-of-arcana-dist/releases/tag/boot1",
+   "sha": "7c2778bbf63890fc06a68ee5435fe234e7e4c94a2a53569411fa5a7a56667012",
+   "size": 28316443
+  }
+ },
+ "files": {
+  "pck/windows/game.pck": {
+   "sha": "a107e928c1c7a11c5fa4d0d00e8e93506911c123ddddd090f8cd271f7c55e6fb",
+   "size": 44224
+  },
+  "pck/android/game.pck": {
+   "sha": "a107e928c1c7a11c5fa4d0d00e8e93506911c123ddddd090f8cd271f7c55e6fb",
+   "size": 44224
+  },
+  "content/story/prologue.txt": {
+   "sha": "a88739bb6116d332437be22b72786c054ab7e211e6e991783d3bdd7c3bbda165",
+   "size": 1033
+  }
+ }
+}
