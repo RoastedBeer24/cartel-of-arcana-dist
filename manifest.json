@@ -1,28 +1,44 @@
 {
- "version": "0.1.4",
- "built": "2026-12-10T01:06:03.497Z",
+ "version": "0.1.5",
+ "built": "2026-12-10T01:12:46.563Z",
  "boot": {
   "windows": {
    "ver": 1,
    "url": "https://github.com/RoastedBeer24/cartel-of-arcana-dist/releases/download/boot1/CartelOfArcana.exe",
-   "sha": "7fa1a12e409faa454207c375ddb4a6abd7f1643a6784ca41d3bedce06ed49eab",
+   "sha": "4f5e3dab9e9d03cddeecaa8fb35ec3d8994709ad3d51dc35e5788db1107cce00",
    "size": 109280656
   },
   "android": {
    "ver": 1,
    "url": "https://github.com/RoastedBeer24/cartel-of-arcana-dist/releases/tag/boot1",
-   "sha": "7c2778bbf63890fc06a68ee5435fe234e7e4c94a2a53569411fa5a7a56667012",
-   "size": 28316443
+   "sha": "4033f9c4a0f1708bb4932229f2f4fdcb4037e3ad03467a2d2c01e4fa820ff9eb",
+   "size": 26505528
   }
  },
  "files": {
   "pck/windows/game.pck": {
-   "sha": "05761d32e812d23cdf0ddf762ad2987d5d64bb90879b925ee9f16b18f77ab4a6",
-   "size": 44640
+   "sha": "c4ad1fe3c4b76bc95a9f4f9b362e5ce4887606dccf0c4351443e45f1b355b0cf",
+   "size": 45904
   },
   "pck/android/game.pck": {
-   "sha": "05761d32e812d23cdf0ddf762ad2987d5d64bb90879b925ee9f16b18f77ab4a6",
-   "size": 44640
+   "sha": "c4ad1fe3c4b76bc95a9f4f9b362e5ce4887606dccf0c4351443e45f1b355b0cf",
+   "size": 45904
+  },
+  "content/fonts/Galmuri-OFL.txt": {
+   "sha": "86a3ee9495f942f0243f18c103da9faca27adb88142613edb8bb852e56c892c1",
+   "size": 4360
+  },
+  "content/fonts/Galmuri11-Bold.ttf": {
+   "sha": "45d901e379138dd91873af157640f60aa4cf6beaa885c3efd2a8c279e039a237",
+   "size": 2613660
+  },
+  "content/fonts/Galmuri11.ttf": {
+   "sha": "e24256f42e43713d2ea086a1e1669d78b968f5b3cc547e5c157f0606ffa5def1",
+   "size": 5376428
+  },
+  "content/fonts/Galmuri14.ttf": {
+   "sha": "6fe6c3fe4369e3837ac348431e8670733d67aa4bd550982baa72cc93c81a1c68",
+   "size": 5636376
   },
   "content/story/prologue.txt": {
    "sha": "e8d6f98aac3fcf0af84a1241b03d07ed17207c18cae654cda7eb99419faa6ee4",
