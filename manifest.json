@@ -1,6 +1,6 @@
 {
- "version": "0.1.5",
- "built": "2026-12-10T01:12:46.563Z",
+ "version": "0.1.6",
+ "built": "2026-12-10T01:50:52.888Z",
  "boot": {
   "windows": {
    "ver": 1,
@@ -17,12 +17,136 @@
  },
  "files": {
   "pck/windows/game.pck": {
-   "sha": "c4ad1fe3c4b76bc95a9f4f9b362e5ce4887606dccf0c4351443e45f1b355b0cf",
-   "size": 45904
+   "sha": "264af3bc056baecead30c74723071e9e3fea05e2d8f61f7fd515214bdfe317e7",
+   "size": 46416
   },
   "pck/android/game.pck": {
-   "sha": "c4ad1fe3c4b76bc95a9f4f9b362e5ce4887606dccf0c4351443e45f1b355b0cf",
-   "size": 45904
+   "sha": "264af3bc056baecead30c74723071e9e3fea05e2d8f61f7fd515214bdfe317e7",
+   "size": 46416
+  },
+  "content/art/bg/office.png": {
+   "sha": "2cd7ad55d70f665a4619cd4348fea6043b1eec44fc34dfff4a51dce2318eb8be",
+   "size": 100174
+  },
+  "content/art/bg/tavern.png": {
+   "sha": "297464a1664bebeae8b4cae3d9d5803e9d35d7fc3110d76f40e2858200861d71",
+   "size": 101110
+  },
+  "content/art/bg/tower_lobby.png": {
+   "sha": "52d65ee7743c84fd5bfa84d29c3af2c67ab4a604b7bbd58879efebd852d14405",
+   "size": 86421
+  },
+  "content/art/bg/workshop.png": {
+   "sha": "1ef572a4e28c742a9d6bd06b94f32fca9c4621a4d3a42a1109056dc3412d9799",
+   "size": 106216
+  },
+  "content/art/char/cecil/normal.png": {
+   "sha": "9a7786674f94ddad388f726d7e2323be0cd8c21397b0038584d5eddaedd049ba",
+   "size": 10721
+  },
+  "content/art/char/cecil/serious.png": {
+   "sha": "6c65c2ecd1f0e73b76873bc0421b8a3456eac895dbd248789a13f914e59d9031",
+   "size": 11253
+  },
+  "content/art/char/cecil/smile.png": {
+   "sha": "9d467e8bc9b9b4a9f3575c407fb8a0f04c4705c4806c25288a0c7d2ac10bb4c8",
+   "size": 11175
+  },
+  "content/art/char/cecil/surprised.png": {
+   "sha": "8961452487592e59f0e82231bc47435d17d442e6fd67b533206f6a946a9337fd",
+   "size": 11179
+  },
+  "content/art/char/cecil/troubled.png": {
+   "sha": "1ceeea557653cdb62c8fb17e7022a1c44a31bb6c966f5ecae54f19b84bed66c9",
+   "size": 11210
+  },
+  "content/art/char/eleonora/angry.png": {
+   "sha": "175d80417d50ff12bddd84ab0c344553bb66d5008c4e06a5b489bb49ee665495",
+   "size": 24181
+  },
+  "content/art/char/eleonora/normal.png": {
+   "sha": "532105b9d2b68cca3baa78f36edbf4f8be916b647ad96bf3ef1197c987f171c8",
+   "size": 23819
+  },
+  "content/art/char/eleonora/surprised.png": {
+   "sha": "238a7ebc991aff461ac846d670c56b527abdf74f368ceef1660338f88bfc539c",
+   "size": 24136
+  },
+  "content/art/char/eleonora/troubled.png": {
+   "sha": "10cb4a52f24866810b2f19ebc6ee64b71b3bc6fbb67b34ffdc47826e5328fe9b",
+   "size": 24218
+  },
+  "content/art/char/fiona/normal.png": {
+   "sha": "98025b6386372420265e1a0f3b8b5d8b769afeaf4cc2ff2491d2144913636576",
+   "size": 13271
+  },
+  "content/art/char/fiona/serious.png": {
+   "sha": "9b88f708b96236cfd59ecd6154b4cf20b0ba04d32d8f290eef58480bd3fd3e0d",
+   "size": 13771
+  },
+  "content/art/char/fiona/smile.png": {
+   "sha": "f3920648c77ab8632932c1faefa4acb9f5b8f18427cbc803f842a94d4ce9af86",
+   "size": 13678
+  },
+  "content/art/char/fiona/surprised.png": {
+   "sha": "a58dcbb9a2e1520ca83d98c1818f52cba92215db7c727e04498422485f50cab8",
+   "size": 13735
+  },
+  "content/art/char/marcel/angry.png": {
+   "sha": "51164b0ec841af44c0fb22edbf661fc90a62b2df9ddf0eb1cb13729546f2ca15",
+   "size": 11190
+  },
+  "content/art/char/marcel/nervous.png": {
+   "sha": "9bac7b774a34da09ccd88fa27d79dcf85ba29145576ab7506dfb89599088f93c",
+   "size": 10944
+  },
+  "content/art/char/marcel/normal.png": {
+   "sha": "bddd44a754e1b729e6c3fb3240bec2de3de20b1c0ca1d66c91bb2816b4f14662",
+   "size": 10733
+  },
+  "content/art/char/marcel/smirk.png": {
+   "sha": "c8e7422f1b635f3980886b4555ddee8088b4613a5c23aed64683c386573b4e2b",
+   "size": 10945
+  },
+  "content/art/char/marcel/surprised.png": {
+   "sha": "29f4a2658e47542d3e2b57f5822e8e9ba54c491c9907c61d5470619ded12579a",
+   "size": 11027
+  },
+  "content/art/char/mirka/normal.png": {
+   "sha": "c6961230ce3ee01ecadff503758045de5f2a80f2329f13a0aa8b295acea9b01a",
+   "size": 15800
+  },
+  "content/art/char/mirka/serious.png": {
+   "sha": "3f64c548790669a0c24fb0d3bc1aa130f1c522bfc1fff412b0c5985716fb7ab2",
+   "size": 16195
+  },
+  "content/art/char/mirka/sleepy.png": {
+   "sha": "c19185b4358af364afbcfb1b6eb44eac621d2dfe87f4be50f8c61ac6ff727c51",
+   "size": 16138
+  },
+  "content/art/char/mirka/smirk.png": {
+   "sha": "f7a4e2a9d361eee76b1fd61e693899ba05b3f7ad0e81042b892ee3a4bd869fe6",
+   "size": 16211
+  },
+  "content/art/char/mirka/surprised.png": {
+   "sha": "8342c5ac5a5d7d02f959c4e0322233d1fa5c3395463e32e8267a767dfaafe230",
+   "size": 16174
+  },
+  "content/art/char/rosalind/annoyed.png": {
+   "sha": "b6c2d20fdb17fef56f4756709b3ef494c87e731c6edcc5ba13b777a3d74df88c",
+   "size": 11804
+  },
+  "content/art/char/rosalind/normal.png": {
+   "sha": "95eb2640e02cfa49b2c1582bb9e800e50e3dccd78285b5293dc9948da4ee23bd",
+   "size": 11662
+  },
+  "content/art/char/rosalind/smile.png": {
+   "sha": "098f0fb7cc0976128cba0c0aa7459268960e1622456c6700fa79eabc18efdaa6",
+   "size": 11908
+  },
+  "content/art/char/rosalind/surprised.png": {
+   "sha": "3ebe0f36c688359a8c782bb6c9052ee3f35dd11bb347ef73558848f9d569833b",
+   "size": 11830
   },
   "content/fonts/Galmuri-OFL.txt": {
    "sha": "86a3ee9495f942f0243f18c103da9faca27adb88142613edb8bb852e56c892c1",
@@ -41,8 +165,8 @@
    "size": 5636376
   },
   "content/story/prologue.txt": {
-   "sha": "e8d6f98aac3fcf0af84a1241b03d07ed17207c18cae654cda7eb99419faa6ee4",
-   "size": 1046
+   "sha": "8625090a47713ebbbc97faf79ebb1a51b1b22d187ab026eee306efd8c57256a8",
+   "size": 1066
   }
  }
 }
