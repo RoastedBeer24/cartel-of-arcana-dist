@@ -1,6 +1,6 @@
 {
- "version": "0.1.6",
- "built": "2026-12-10T01:50:52.888Z",
+ "version": "0.1.7",
+ "built": "2026-12-14T15:17:36.621Z",
  "boot": {
   "windows": {
    "ver": 1,
@@ -17,12 +17,12 @@
  },
  "files": {
   "pck/windows/game.pck": {
-   "sha": "264af3bc056baecead30c74723071e9e3fea05e2d8f61f7fd515214bdfe317e7",
-   "size": 46416
+   "sha": "7bc31fab9f34fd9d5870eab6c8d634fc67ea4ed080fff6d9e499ba2967365a0a",
+   "size": 80976
   },
   "pck/android/game.pck": {
-   "sha": "264af3bc056baecead30c74723071e9e3fea05e2d8f61f7fd515214bdfe317e7",
-   "size": 46416
+   "sha": "7bc31fab9f34fd9d5870eab6c8d634fc67ea4ed080fff6d9e499ba2967365a0a",
+   "size": 80976
   },
   "content/art/bg/office.png": {
    "sha": "2cd7ad55d70f665a4619cd4348fea6043b1eec44fc34dfff4a51dce2318eb8be",
@@ -37,8 +37,8 @@
    "size": 86421
   },
   "content/art/bg/workshop.png": {
-   "sha": "1ef572a4e28c742a9d6bd06b94f32fca9c4621a4d3a42a1109056dc3412d9799",
-   "size": 106216
+   "sha": "dbc891a04b644c0b3ab2cc791894b689b4f48e0030be92f6db8e49ae330a25f6",
+   "size": 112399
   },
   "content/art/char/cecil/normal.png": {
    "sha": "9a7786674f94ddad388f726d7e2323be0cd8c21397b0038584d5eddaedd049ba",
@@ -148,6 +148,14 @@
    "sha": "3ebe0f36c688359a8c782bb6c9052ee3f35dd11bb347ef73558848f9d569833b",
    "size": 11830
   },
+  "content/cases/ch1.json": {
+   "sha": "20bd0c5e16b501b6166f597169199debabc2ffa59e4d173c7578bc5c1560ccd4",
+   "size": 15454
+  },
+  "content/cases/rules.json": {
+   "sha": "72892d1ba3081cf17917abb951345bf1fb78ed712d770e0dc583b8bf3ed9e5bd",
+   "size": 1185
+  },
   "content/fonts/Galmuri-OFL.txt": {
    "sha": "86a3ee9495f942f0243f18c103da9faca27adb88142613edb8bb852e56c892c1",
    "size": 4360
@@ -163,6 +171,10 @@
   "content/fonts/Galmuri14.ttf": {
    "sha": "6fe6c3fe4369e3837ac348431e8670733d67aa4bd550982baa72cc93c81a1c68",
    "size": 5636376
+  },
+  "content/story/ch1.txt": {
+   "sha": "e018a40ff86ad08ce9a666c7bf042fbc0a31aba63f7506077a1631ba4e8652bd",
+   "size": 22868
   },
   "content/story/prologue.txt": {
    "sha": "8625090a47713ebbbc97faf79ebb1a51b1b22d187ab026eee306efd8c57256a8",
