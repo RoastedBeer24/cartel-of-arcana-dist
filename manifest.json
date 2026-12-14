@@ -1,6 +1,6 @@
 {
- "version": "0.1.7",
- "built": "2026-12-14T15:17:36.621Z",
+ "version": "0.1.8",
+ "built": "2026-12-14T15:31:02.917Z",
  "boot": {
   "windows": {
    "ver": 1,
@@ -17,12 +17,12 @@
  },
  "files": {
   "pck/windows/game.pck": {
-   "sha": "7bc31fab9f34fd9d5870eab6c8d634fc67ea4ed080fff6d9e499ba2967365a0a",
-   "size": 80976
+   "sha": "0290c1e0a714d69a00f38fcbe4b51ace5eeb2b22d1464e15cb271113eb305461",
+   "size": 82176
   },
   "pck/android/game.pck": {
-   "sha": "7bc31fab9f34fd9d5870eab6c8d634fc67ea4ed080fff6d9e499ba2967365a0a",
-   "size": 80976
+   "sha": "0290c1e0a714d69a00f38fcbe4b51ace5eeb2b22d1464e15cb271113eb305461",
+   "size": 82176
   },
   "content/art/bg/office.png": {
    "sha": "2cd7ad55d70f665a4619cd4348fea6043b1eec44fc34dfff4a51dce2318eb8be",
@@ -39,6 +39,10 @@
   "content/art/bg/workshop.png": {
    "sha": "dbc891a04b644c0b3ab2cc791894b689b4f48e0030be92f6db8e49ae330a25f6",
    "size": 112399
+  },
+  "content/art/char/bram/normal.png": {
+   "sha": "c7e9205dffe143df8b0f3936fa8cbc1475c97ef622b59f735a753f60c68137c3",
+   "size": 14575
   },
   "content/art/char/cecil/normal.png": {
    "sha": "9a7786674f94ddad388f726d7e2323be0cd8c21397b0038584d5eddaedd049ba",
@@ -92,6 +96,10 @@
    "sha": "a58dcbb9a2e1520ca83d98c1818f52cba92215db7c727e04498422485f50cab8",
    "size": 13735
   },
+  "content/art/char/horace/normal.png": {
+   "sha": "4fb09d31f5531b10b72dc020085878b6548c31db840cf57682652ad5f1c56047",
+   "size": 13714
+  },
   "content/art/char/marcel/angry.png": {
    "sha": "51164b0ec841af44c0fb22edbf661fc90a62b2df9ddf0eb1cb13729546f2ca15",
    "size": 11190
@@ -132,6 +140,10 @@
    "sha": "8342c5ac5a5d7d02f959c4e0322233d1fa5c3395463e32e8267a767dfaafe230",
    "size": 16174
   },
+  "content/art/char/oswin/portrait.png": {
+   "sha": "86116f9a96828fb159f623d99281792b8120ed10ea08e748dce6ca25502fc624",
+   "size": 36015
+  },
   "content/art/char/rosalind/annoyed.png": {
    "sha": "b6c2d20fdb17fef56f4756709b3ef494c87e731c6edcc5ba13b777a3d74df88c",
    "size": 11804
@@ -147,6 +159,78 @@
   "content/art/char/rosalind/surprised.png": {
    "sha": "3ebe0f36c688359a8c782bb6c9052ee3f35dd11bb347ef73558848f9d569833b",
    "size": 11830
+  },
+  "content/art/char/shadow/contract.png": {
+   "sha": "b1bbe3087a425b51a1ea372db8d216e5515a436a2bc5cabeb37b779434dd1e34",
+   "size": 11822
+  },
+  "content/art/char/shadow/strike.png": {
+   "sha": "51277a2736def0155a78c38c1e4052f18a79b1566ee6baf804463de8ddd8ae21",
+   "size": 13461
+  },
+  "content/audio/bgm/confront.json": {
+   "sha": "3426036b4d0c7fefbbb4d8b6e4037ac7d29017b845c1d709a6266d74ebeb4536",
+   "size": 42
+  },
+  "content/audio/bgm/confront.mp3": {
+   "sha": "0922e854943d3fa6cda4c9c0adf811ffd956e71197ab5f4409e05ce8ec4966ef",
+   "size": 2628140
+  },
+  "content/audio/bgm/investigate.json": {
+   "sha": "41f8234671761a2b9fc61f7d2585e122a09e51ea25875dea7dcabbea83da8acf",
+   "size": 43
+  },
+  "content/audio/bgm/investigate.mp3": {
+   "sha": "cb60fafe1117026113e019842de140f153df04380fb1f841b34d052d1b266008",
+   "size": 4597292
+  },
+  "content/audio/bgm/office.json": {
+   "sha": "f018da05ed1d8703a45d41cdb7d0d6123b5f268df2ac426689d13235cebce3b4",
+   "size": 43
+  },
+  "content/audio/bgm/office.mp3": {
+   "sha": "7436c5d5ab6cf6e690ed817c076d765171d2876c18e4b560f5ad54d834cd3c44",
+   "size": 5576492
+  },
+  "content/audio/bgm/resolve.mp3": {
+   "sha": "a291b446171120d56b8ca76570d6d426d8e9933a881ffeee18e9a8cd4ee9ac3a",
+   "size": 2329220
+  },
+  "content/audio/sfx/bells.wav": {
+   "sha": "36d7e046a10b39bdbb8da61122e8c9b6c3384c45abec0a235f9f06a2021970df",
+   "size": 176172
+  },
+  "content/audio/sfx/click.wav": {
+   "sha": "637ec21af37b03eeee6d70ff3bcd178d8eac9fa99cba0c29ff1c95e87ed0af18",
+   "size": 4072
+  },
+  "content/audio/sfx/evidence.wav": {
+   "sha": "d14ba8be658437dd7c0a2ab5ea0f515f6864edfbab572049348f70a27e48c21f",
+   "size": 39200
+  },
+  "content/audio/sfx/hit.wav": {
+   "sha": "70f964b3f1c030c6e7cb52a54478e9c4a698407b803f02f2eb123086702fedc7",
+   "size": 65580
+  },
+  "content/audio/sfx/pen.wav": {
+   "sha": "659ddc3f40a74b23bd54862e9115dbd9fd13acc51796e3e9f81b36fe8de95d9f",
+   "size": 65468
+  },
+  "content/audio/sfx/resonance.wav": {
+   "sha": "2698a0a5d00655200d4150440c768d875a36259ca7373fb4d413961db5e77df1",
+   "size": 83244
+  },
+  "content/audio/sfx/seal.wav": {
+   "sha": "fe302dc25f857a522693e05763bd3dff16e7fd789dbe7098624936cd38146665",
+   "size": 73652
+  },
+  "content/audio/sfx/strike.wav": {
+   "sha": "8e58b05b4beda6a22812bdf68739e147ce0f069287fc3548ee023371d1e470b8",
+   "size": 55718
+  },
+  "content/audio/sfx/wrong.wav": {
+   "sha": "6facd2a9d233f19dd2c32096d4b0f778edd63a11cf2874d6a1ea8baa90bc08e1",
+   "size": 36908
   },
   "content/cases/ch1.json": {
    "sha": "20bd0c5e16b501b6166f597169199debabc2ffa59e4d173c7578bc5c1560ccd4",
@@ -173,8 +257,8 @@
    "size": 5636376
   },
   "content/story/ch1.txt": {
-   "sha": "e018a40ff86ad08ce9a666c7bf042fbc0a31aba63f7506077a1631ba4e8652bd",
-   "size": 22868
+   "sha": "229d272eeb93f21744d1bffbed904cd805e3030a5da50db4e14f157f77964dba",
+   "size": 23304
   },
   "content/story/prologue.txt": {
    "sha": "8625090a47713ebbbc97faf79ebb1a51b1b22d187ab026eee306efd8c57256a8",
